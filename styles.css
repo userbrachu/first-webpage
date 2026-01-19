@@ -62,7 +62,6 @@ header .links{
 /* INFO */
 #info{
     height: 80vh;
-    border: 1px solid red;
     text-align: center;
 }
 .info-container{
@@ -80,24 +79,31 @@ header .links{
     padding: 30px 0;
 }
 .info-pictures{
+    height: 100%;
     display: flex;
     justify-content: space-evenly;
     gap: 20px;
 }
 .pictures{
-    box-shadow: 3px 3px 3px #000;
     width: 200px;
-    height: 300px;
+    height: 80%;
+    position: relative;
+    background: url("./images/pic-1.jpg") center / cover no-repeat;
+}
+.pictures::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+    transition: background .4s ease;
+}
+.pictures:hover::after{
+    background: rgba(0,0,0,0.8);
 }
 .pic-container{
-    border: 1px solid goldenrod;
-    background-image: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0, .9) 80%, rgba(0,0, 1) 100%), url("./images/pic-1.jpg");    
-    background-position: center;
-    background-size: cover;
-    height: 50%;
+    height: 100%;
 }
 .pic-description{
-    border: 1px solid goldenrod;
     color: goldenrod;
     text-shadow: .5px .5px .5px #fff; 
     height: 50%;
