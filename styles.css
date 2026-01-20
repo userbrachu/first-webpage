@@ -112,3 +112,63 @@ header .links{
 .pictures img{
     height: 100%; 
 }
+
+/* QUOTE */
+
+#quote{
+    height: 60vh;
+    background-color: rgb(207, 207, 207);
+}
+.quote-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.quote-text{
+    font-style: italic;
+    font-size: 2em;
+    text-align: left;
+    width: 60%;
+    margin-bottom: 30px;
+}
+.quote-creator{
+    width: 60%;
+    font-size: 1.5em;
+    text-align: right;
+}
+
+/* SIGN UP */
+
+#sign-up{
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.article-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 80%;
+    height: 50%;
+    background-color: #3882F6;
+    border-radius: 15px;
+}
+.article-text, button{
+    color: #fff;
+}
+button{
+    background-color: transparent;
+    padding: 5px 20px;
+    border-color: white;
+    border-radius: 5px;
+}
+footer{
+    background-color: #1F2937;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
